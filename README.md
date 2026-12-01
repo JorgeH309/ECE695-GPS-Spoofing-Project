@@ -38,7 +38,23 @@ cd Executables/
 Tool logs and coordinates will begin to display on the terminal.
 
 # Interfacing with Paper's Algorithm
-Download original route from Google Maps or similar direction service. Decide on a spoofed route. Generate coordinates necessary to spoof receiver into taking the spoofed route. Place these coordinates into a CSV. 
+`route_to_motion.py` connects `location_spoof.py` (Algorithm 1) to the transmit pipeline so coordinates no longer have to be built by hand.
+
+`location_spoof.attack()` returns `AttackResult`s whose `ghost_route`/`victim_route` are node paths in the graph's **projected UTM CRS** (meters). gps-sdr-sim's `-x` flag wants a headerless **10 Hz lat/lon/alt** CSV (same format as the files in `/CoordinateFIles`). `route_to_motion.py` bridges them: it follows the **ghost** route's road polyline (the track the receiver must report for the nav app to issue the diverting turns), resamples it to a constant ground speed, inverse-projects to WGS84, and writes the motion CSV. It auto-fits the speed if a route would exceed gps-sdr-sim's ~300 s dynamic cap.
+
+Run the attack and export a motion file in one step:
+```sh
+python3 route_to_motion.py --live --loc-ac 40.4259 -86.9081 --dest 40.4350 -86.9000 -o CoordinateFIles/spoof_route.csv
+```
+Or, if `attack()` output is produced elsewhere, pickle `(G, result)` and convert:
+```sh
+python3 route_to_motion.py --pickle result.pkl -o CoordinateFIles/spoof_route.csv
+```
+Useful flags: `--which ghost|victim` (default `ghost`), `--speed` m/s (default 12), `--index` (which attack option). Then feed the CSV to the transmit pipeline:
+```sh
+python3 full_tx_pipeline.py CoordinateFIles/spoof_route.csv
+```
+`full_tx_pipeline.py` now reads the motion file via gps-sdr-sim `-x` (duration taken from the file) instead of a static location. To do it manually instead, decide on a spoofed route, place lat/lon/alt rows into a CSV in the `/CoordinateFIles` format, and pass it to `full_tx_pipeline.py`.
 
 # Resources
 Hack RF One: https://greatscottgadgets.com/hackrf/one/

@@ -1,4 +1,5 @@
 import argparse
+import math
 import subprocess
 from pathlib import Path
 from hackrf_tx import HackRFTransmitter
@@ -32,13 +33,20 @@ def main():
         print(f"Error: ephemeris file not found: {EPHEMERIS_FILE}")
         return
 
-    # 3. Generate the IQ file
+    # 3. Generate the IQ file from the dynamic LLH motion CSV (-x). Duration is
+    #    taken from the last timestamp in the file, capped at the gps-sdr-sim
+    #    dynamic limit (~300 s).
+    with csv_path.open() as handle:
+        last_row = [line for line in handle if line.strip()][-1]
+    # Floor (not ceil) so -d never exceeds the motion file's actual span, which
+    # some gps-sdr-sim builds reject; cap at the ~300 s dynamic limit.
+    duration = max(1, min(math.floor(float(last_row.split(",")[0])), 300))
+
     command = [
         GPS_SDR_SIM,
         "-e", EPHEMERIS_FILE,
-        "-d", "110",
-        "-l", "25.544326,-80.410226,180",
-        #"-x", str(csv_path),
+        "-x", str(csv_path),
+        "-d", str(duration),
         "-s", str(SAMPLE_RATE),
         "-b", "8",
         "-o", OUTPUT_IQ_FILE,
