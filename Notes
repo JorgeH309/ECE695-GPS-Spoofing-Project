@@ -1,0 +1,3 @@
+- full_tx_pipeline.py sets up IQ file
+- rtlsdr_rx.py listens for X seconds at desired frequency and outputs file (signed 8 bit IQ values)
+- run gnss tool to decode output files

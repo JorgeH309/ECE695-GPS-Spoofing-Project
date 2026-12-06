@@ -1,8 +1,8 @@
 import numpy as np
 from pathlib import Path
 # RTLSDR reads unsigned 8-bit interleaved IQ data
-input_file = Path("./IQFiles/rtl_gps_l1.bin")
-output_file = Path("./IQFiles/rtl_gps_l1_signed.bin")
+input_file = Path("./../IQFiles/rtl_gps_l1.bin")
+output_file = Path("./../IQFiles/rtl_gps_l1_signed.bin")
 
 # Read unsigned 8-bit interleaved IQ
 iq_unsigned = np.fromfile(input_file, dtype=np.uint8)

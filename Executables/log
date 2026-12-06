@@ -1,0 +1,255 @@
+Initializing GNSS-SDR v0.0.22 ... Please wait.
+Logging will be written at "/var/folders/_b/p4q4k8s16q3f088_r_w_zgtw0000gn/T/"
+Use gnss-sdr --log_dir=/path/to/log to change that.
+RF Channels: 1
+Starting a TCP/IP server of RTCM messages on port 2101
+The TCP/IP server of RTCM messages is up and running. Accepting connections ...
+Processing file ./../IQFiles/rtl_gps_l1_signed.bin, which contains 500000000 samples (500000000 bytes)
+GNSS signal recorded time to be processed: 99.95 [s]
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+buffer_double_mapped :warning: allocate_buffer: tried to allocate   431 items of size 152. Due to alignment requirements   2048 were allocated.  If this isn't OK, consider padding   your structure to a power-of-two bytes.   On this platform, our allocation granularity is 16384 bytes.
+Current receiver time: 1 s
+Tracking of GPS L1 C/A signal started on channel 5 for satellite GPS PRN 06 (Block IIF)
+Tracking of GPS L1 C/A signal started on channel 2 for satellite GPS PRN 03 (Block IIF)
+Tracking of GPS L1 C/A signal started on channel 6 for satellite GPS PRN 12 (Block IIR-M)
+Tracking of GPS L1 C/A signal started on channel 0 for satellite GPS PRN 16 (Block IIR)
+Tracking of GPS L1 C/A signal started on channel 1 for satellite GPS PRN 27 (Block IIF)
+Tracking of GPS L1 C/A signal started on channel 4 for satellite GPS PRN 01 (Block IIF)
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Tracking of GPS L1 C/A signal started on channel 3 for satellite GPS PRN 26 (Block IIF)
+Current receiver time: 2 s
+Current receiver time: 3 s
+Current receiver time: 4 s
+Current receiver time: 5 s
+Current receiver time: 6 s
+Current receiver time: 7 s
+Current receiver time: 8 s
+Current receiver time: 9 s
+Current receiver time: 10 s
+Current receiver time: 11 s
+Current receiver time: 12 s
+Loss of lock in channel 6, satellite GPS PRN 12 (Block IIR-M) !
+Loss of lock in channel 0, satellite GPS PRN 16 (Block IIR) !
+Tracking of GPS L1 C/A signal started on channel 6 for satellite GPS PRN 12 (Block IIR-M)
+Tracking of GPS L1 C/A signal started on channel 0 for satellite GPS PRN 16 (Block IIR)
+Loss of lock in channel 2, satellite GPS PRN 03 (Block IIF) !
+Loss of lock in channel 4, satellite GPS PRN 01 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 4 for satellite GPS PRN 01 (Block IIF)
+Loss of lock in channel 7, satellite GPS PRN 18 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 2 for satellite GPS PRN 30 (Block IIF)
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Loss of lock in channel 3, satellite GPS PRN 26 (Block IIF) !
+Current receiver time: 13 s
+Tracking of GPS L1 C/A signal started on channel 3 for satellite GPS PRN 05 (Block IIR-M)
+Current receiver time: 14 s
+Current receiver time: 15 s
+Current receiver time: 16 s
+Current receiver time: 17 s
+Current receiver time: 18 s
+Current receiver time: 19 s
+Current receiver time: 20 s
+Current receiver time: 21 s
+Loss of lock in channel 5, satellite GPS PRN 06 (Block IIF) !
+Current receiver time: 22 s
+Tracking of GPS L1 C/A signal started on channel 5 for satellite GPS PRN 06 (Block IIF)
+Loss of lock in channel 1, satellite GPS PRN 27 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 1 for satellite GPS PRN 27 (Block IIF)
+Current receiver time: 23 s
+Loss of lock in channel 6, satellite GPS PRN 12 (Block IIR-M) !
+Tracking of GPS L1 C/A signal started on channel 6 for satellite GPS PRN 12 (Block IIR-M)
+Loss of lock in channel 2, satellite GPS PRN 30 (Block IIF) !
+Current receiver time: 24 s
+Tracking of GPS L1 C/A signal started on channel 2 for satellite GPS PRN 03 (Block IIF)
+Loss of lock in channel 3, satellite GPS PRN 05 (Block IIR-M) !
+Tracking of GPS L1 C/A signal started on channel 3 for satellite GPS PRN 05 (Block IIR-M)
+Current receiver time: 25 s
+Current receiver time: 26 s
+Current receiver time: 27 s
+Current receiver time: 28 s
+Current receiver time: 29 s
+Current receiver time: 30 s
+Current receiver time: 31 s
+Current receiver time: 32 s
+Loss of lock in channel 5, satellite GPS PRN 06 (Block IIF) !
+Current receiver time: 33 s
+Tracking of GPS L1 C/A signal started on channel 5 for satellite GPS PRN 06 (Block IIF)
+Loss of lock in channel 0, satellite GPS PRN 16 (Block IIR) !
+Loss of lock in channel 4, satellite GPS PRN 01 (Block IIF) !
+Loss of lock in channel 7, satellite GPS PRN 18 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Tracking of GPS L1 C/A signal started on channel 4 for satellite GPS PRN 16 (Block IIR)
+Current receiver time: 34 s
+Tracking of GPS L1 C/A signal started on channel 0 for satellite GPS PRN 01 (Block IIF)
+Loss of lock in channel 6, satellite GPS PRN 12 (Block IIR-M) !
+Tracking of GPS L1 C/A signal started on channel 6 for satellite GPS PRN 30 (Block IIF)
+Current receiver time: 35 s
+Loss of lock in channel 2, satellite GPS PRN 03 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 2 for satellite GPS PRN 10 (Block IIF)
+Current receiver time: 36 s
+Current receiver time: 37 s
+Current receiver time: 38 s
+Current receiver time: 39 s
+Current receiver time: 40 s
+Current receiver time: 41 s
+Current receiver time: 42 s
+Current receiver time: 43 s
+Loss of lock in channel 1, satellite GPS PRN 27 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 1 for satellite GPS PRN 27 (Block IIF)
+Current receiver time: 44 s
+Loss of lock in channel 7, satellite GPS PRN 18 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Current receiver time: 45 s
+Loss of lock in channel 3, satellite GPS PRN 05 (Block IIR-M) !
+Tracking of GPS L1 C/A signal started on channel 3 for satellite GPS PRN 05 (Block IIR-M)
+Loss of lock in channel 6, satellite GPS PRN 30 (Block IIF) !
+Current receiver time: 46 s
+Tracking of GPS L1 C/A signal started on channel 6 for satellite GPS PRN 04 (Block III)
+Current receiver time: 47 s
+Current receiver time: 48 s
+Current receiver time: 49 s
+Current receiver time: 50 s
+Current receiver time: 51 s
+Current receiver time: 52 s
+Current receiver time: 53 s
+Current receiver time: 54 s
+Loss of lock in channel 5, satellite GPS PRN 06 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 5 for satellite GPS PRN 06 (Block IIF)
+Loss of lock in channel 4, satellite GPS PRN 16 (Block IIR) !
+Tracking of GPS L1 C/A signal started on channel 4 for satellite GPS PRN 16 (Block IIR)
+Current receiver time: 55 s
+Loss of lock in channel 0, satellite GPS PRN 01 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 0 for satellite GPS PRN 30 (Block IIF)
+Loss of lock in channel 7, satellite GPS PRN 18 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Current receiver time: 56 s
+Loss of lock in channel 2, satellite GPS PRN 10 (Block IIF) !
+Loss of lock in channel 3, satellite GPS PRN 05 (Block IIR-M) !
+Tracking of GPS L1 C/A signal started on channel 3 for satellite GPS PRN 05 (Block IIR-M)
+Tracking of GPS L1 C/A signal started on channel 2 for satellite GPS PRN 12 (Block IIR-M)
+Current receiver time: 57 s
+Current receiver time: 58 s
+Current receiver time: 59 s
+Current receiver time: 1 min 0 s
+Current receiver time: 1 min 1 s
+Current receiver time: 1 min 2 s
+Current receiver time: 1 min 3 s
+Current receiver time: 1 min 4 s
+Loss of lock in channel 1, satellite GPS PRN 27 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 1 for satellite GPS PRN 27 (Block IIF)
+Current receiver time: 1 min 5 s
+Loss of lock in channel 5, satellite GPS PRN 06 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 5 for satellite GPS PRN 06 (Block IIF)
+Current receiver time: 1 min 6 s
+Loss of lock in channel 0, satellite GPS PRN 30 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 0 for satellite GPS PRN 30 (Block IIF)
+Loss of lock in channel 7, satellite GPS PRN 18 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Current receiver time: 1 min 7 s
+Loss of lock in channel 6, satellite GPS PRN 04 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 6 for satellite GPS PRN 14 (Block III)
+Loss of lock in channel 2, satellite GPS PRN 12 (Block IIR-M) !
+Current receiver time: 1 min 8 s
+Tracking of GPS L1 C/A signal started on channel 2 for satellite GPS PRN 01 (Block IIF)
+Current receiver time: 1 min 9 s
+Current receiver time: 1 min 10 s
+Current receiver time: 1 min 11 s
+Current receiver time: 1 min 12 s
+Current receiver time: 1 min 13 s
+Current receiver time: 1 min 14 s
+Current receiver time: 1 min 15 s
+Loss of lock in channel 4, satellite GPS PRN 16 (Block IIR) !
+Current receiver time: 1 min 16 s
+Tracking of GPS L1 C/A signal started on channel 4 for satellite GPS PRN 03 (Block IIF)
+Loss of lock in channel 5, satellite GPS PRN 06 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 5 for satellite GPS PRN 06 (Block IIF)
+Current receiver time: 1 min 17 s
+Loss of lock in channel 3, satellite GPS PRN 05 (Block IIR-M) !
+Tracking of GPS L1 C/A signal started on channel 3 for satellite GPS PRN 05 (Block IIR-M)
+Loss of lock in channel 0, satellite GPS PRN 30 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 0 for satellite GPS PRN 30 (Block IIF)
+Loss of lock in channel 7, satellite GPS PRN 18 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Current receiver time: 1 min 18 s
+Loss of lock in channel 6, satellite GPS PRN 14 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 6 for satellite GPS PRN 10 (Block IIF)
+Current receiver time: 1 min 19 s
+Current receiver time: 1 min 20 s
+Current receiver time: 1 min 21 s
+Current receiver time: 1 min 22 s
+Current receiver time: 1 min 23 s
+Current receiver time: 1 min 24 s
+Current receiver time: 1 min 25 s
+Loss of lock in channel 1, satellite GPS PRN 27 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 1 for satellite GPS PRN 27 (Block IIF)
+Current receiver time: 1 min 26 s
+Current receiver time: 1 min 27 s
+Loss of lock in channel 4, satellite GPS PRN 03 (Block IIF) !
+Loss of lock in channel 5, satellite GPS PRN 06 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 5 for satellite GPS PRN 06 (Block IIF)
+Tracking of GPS L1 C/A signal started on channel 4 for satellite GPS PRN 26 (Block IIF)
+Current receiver time: 1 min 28 s
+Loss of lock in channel 0, satellite GPS PRN 30 (Block IIF) !
+Loss of lock in channel 7, satellite GPS PRN 18 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 0 for satellite GPS PRN 16 (Block IIR)
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Current receiver time: 1 min 29 s
+Loss of lock in channel 2, satellite GPS PRN 01 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 2 for satellite GPS PRN 01 (Block IIF)
+Current receiver time: 1 min 30 s
+Current receiver time: 1 min 31 s
+Current receiver time: 1 min 32 s
+Current receiver time: 1 min 33 s
+Current receiver time: 1 min 34 s
+Current receiver time: 1 min 35 s
+Current receiver time: 1 min 36 s
+Current receiver time: 1 min 37 s
+Current receiver time: 1 min 38 s
+Loss of lock in channel 5, satellite GPS PRN 06 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 5 for satellite GPS PRN 06 (Block IIF)
+Loss of lock in channel 3, satellite GPS PRN 05 (Block IIR-M) !
+Tracking of GPS L1 C/A signal started on channel 3 for satellite GPS PRN 05 (Block IIR-M)
+Current receiver time: 1 min 39 s
+Loss of lock in channel 0, satellite GPS PRN 16 (Block IIR) !
+Loss of lock in channel 7, satellite GPS PRN 18 (Block III) !
+Tracking of GPS L1 C/A signal started on channel 7 for satellite GPS PRN 18 (Block III)
+Loss of lock in channel 6, satellite GPS PRN 10 (Block IIF) !
+Current receiver time: 1 min 40 s
+Tracking of GPS L1 C/A signal started on channel 6 for satellite GPS PRN 16 (Block IIR)
+Tracking of GPS L1 C/A signal started on channel 0 for satellite GPS PRN 31 (Block IIR-M)
+Loss of lock in channel 2, satellite GPS PRN 01 (Block IIF) !
+Tracking of GPS L1 C/A signal started on channel 2 for satellite GPS PRN 01 (Block IIF)
+Stopping GNSS-SDR, please wait!
+Stopping TCP/IP server on port 2101
+Generating .mat file for ./track_ch7.dat
+Generating .mat file for ./track_ch6.dat
+Generating .mat file for ./track_ch5.dat
+Generating .mat file for ./track_ch4.dat
+Generating .mat file for ./track_ch3.dat
+Generating .mat file for ./track_ch2.dat
+Generating .mat file for ./track_ch1.dat
+Generating .mat file for ./track_ch0.dat
+Total GNSS-SDR run time: 20.9818 [seconds]
+GNSS-SDR program ended.

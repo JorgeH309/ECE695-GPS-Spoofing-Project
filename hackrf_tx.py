@@ -8,8 +8,8 @@ class HackRFTransmitter:
         self,
         sample_rate=2_500_000,
         frequency=1_575_420_000,
-        tx_gain=1,
-        amp_enable=False,
+        tx_gain=10,
+        amp_enable=True,
         antenna_enable=False,
     ):
         self.sample_rate = sample_rate
