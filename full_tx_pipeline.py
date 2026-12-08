@@ -45,7 +45,10 @@ def main():
     command = [
         GPS_SDR_SIM,
         "-e", EPHEMERIS_FILE,
-        "-x", str(csv_path),
+        "-x", str(csv_path), 
+        #"-d", "110",
+        #"-l", "25.544326,-80.410226,180",
+        #"-x", str(csv_path),
         "-d", str(duration),
         "-s", str(SAMPLE_RATE),
         "-b", "8",

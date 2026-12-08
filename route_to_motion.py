@@ -185,6 +185,51 @@ def attack_result_to_csv(G, result, out_path, which="ghost", speed_mps=12.0,
     }
 
 
+# --- raw waypoint dump (inspection only) -------------------------------------
+def write_waypoint_csv(G, route, out_path, crs=None):
+    """Dump a route's raw graph-node waypoints (the intersection vertices,
+    unresampled) to a CSV for eyeballing or hand-off.
+
+    NOT a gps-sdr-sim motion file: it is sparse, has no timing, and follows the
+    straight-line node sequence rather than edge geometry. Do not pass it to
+    full_tx_pipeline.py. The leading ``#`` comment and the header row mark it as
+    distinct from the headerless motion files in CoordinateFIles/.
+    """
+    node_path = _route_nodes(route)
+    xs = np.array([_xy(G, n)[0] for n in node_path], float)
+    ys = np.array([_xy(G, n)[1] for n in node_path], float)
+    transformer = Transformer.from_crs(crs or _graph_crs(G), "EPSG:4326",
+                                       always_xy=True)
+    lons, lats = transformer.transform(xs, ys)
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("w", newline="", encoding="utf-8") as f:
+        f.write("# raw route waypoints for inspection only -- "
+                "NOT a gps-sdr-sim motion file (sparse, no timing)\n")
+        f.write("point_index,node_id,latitude,longitude\n")
+        for i, (n, la, lo) in enumerate(zip(node_path, lats, lons)):
+            f.write(f"{i},{n},{la:.9f},{lo:.9f}\n")
+    return out_path, node_path, lats, lons
+
+
+def attack_result_to_waypoint_csv(G, result, out_path, which="ghost", crs=None):
+    """Write the ghost (default) or victim route's raw waypoints for inspection.
+
+    Returns metadata (also what the CLI prints).
+    """
+    route = {"ghost": result.ghost_route, "victim": result.victim_route}[which]
+    _, node_path, lats, lons = write_waypoint_csv(G, route, out_path, crs=crs)
+    return {
+        "path": str(out_path),
+        "which": which,
+        "waypoints": int(len(node_path)),
+        "segments": int(len(route)),
+        "start_latlon": (round(float(lats[0]), 6), round(float(lons[0]), 6)),
+        "end_latlon": (round(float(lats[-1]), 6), round(float(lons[-1]), 6)),
+    }
+
+
 # --- CLI ---------------------------------------------------------------------
 def _run_live(args):
     """Run the attack live (needs osmnx/geopandas) and export option --index."""
@@ -221,10 +266,15 @@ def main():
     src.add_argument("--live", action="store_true",
                      help="run location_spoof.attack() live (needs osmnx/geopandas)")
     p.add_argument("--which", choices=("ghost", "victim"), default="ghost")
+    p.add_argument("--raw", action="store_true",
+                   help="dump raw route waypoints for inspection instead of a "
+                        "motion file (NOT usable by full_tx_pipeline.py)")
     p.add_argument("--speed", type=float, default=12.0, help="m/s (default 12)")
     p.add_argument("--rate", type=float, default=10.0, help="Hz (default 10)")
     p.add_argument("--alt", type=float, default=187.0, help="altitude m")
-    p.add_argument("-o", "--out", default="CoordinateFIles/spoof_route.csv")
+    p.add_argument("-o", "--out", default=None,
+                   help="output path (default: spoof_route.csv, or "
+                        "<which>_waypoints.csv with --raw)")
     # live-only inputs
     p.add_argument("--center", type=float, nargs=2, default=[40.4259, -86.9081],
                    metavar=("LAT", "LON"))
@@ -242,8 +292,18 @@ def main():
         with open(args.pickle, "rb") as f:
             G, result = pickle.load(f)
 
+    if args.raw:
+        out = args.out or f"CoordinateFIles/{args.which}_waypoints.csv"
+        meta = attack_result_to_waypoint_csv(G, result, out, which=args.which)
+        print(f"Wrote {meta['path']}  (INSPECTION ONLY -- not a motion file)")
+        print(f"  {meta['which']} route: {meta['waypoints']} waypoints across "
+              f"{meta['segments']} segment(s)")
+        print(f"  start {meta['start_latlon']} -> end {meta['end_latlon']}")
+        return
+
+    out = args.out or "CoordinateFIles/spoof_route.csv"
     meta = attack_result_to_csv(
-        G, result, args.out, which=args.which, speed_mps=args.speed,
+        G, result, out, which=args.which, speed_mps=args.speed,
         rate_hz=args.rate, altitude_m=args.alt)
 
     if meta["warning"]:
